@@ -1,0 +1,11 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091"
+    },
+    "id": "qwcors.megahack-example",
+    "name": "Mega Hack Example",
+    "version": "v1.0.0",
+    "developer": "qwcors",
+    "description": "Example Geode mod using Mega Hack Extensions."
+}
